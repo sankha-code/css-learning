@@ -1,0 +1,20 @@
+p::first-letter{
+    color: rgb(106, 23, 184);
+}
+/* p::first-line{
+    color: chartreuse;
+} */
+p::after{
+    content: "thankyou";
+}
+p::before{
+    content: url("../download (1).jpeg");
+}
+/* li::marker{
+    color: blueviolet;
+    content:url(	"&#128515"	);
+} */
+p::selection{
+    color:blue;
+    background-color: wheat;
+}

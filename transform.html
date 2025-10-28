@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            background-color: blue;
+            height: 200px;
+            width: 200px;
+            color:white;
+            font-size: 50px;
+            text-align: center;
+            line-height: 200px;
+            margin: 200px 300px;
+            /* transform:translateX(200px) ;
+            transform: translateY(300px); */
+            /* transform: translate(200px,300px); */
+            /* transform:skewX(45deg);
+            transform: skewY(60deg); */
+            /* transform: skew(45deg,50deg); */
+            /* transition-property:all;
+            transition-duration: 10s;
+            transition-timing-function: ease;
+            transition-delay:2s;
+             */
+             transition: transform 5s ease 2s;
+            
+
+
+
+        }
+        .box:hover{
+            /* transform:ScaleX(2);
+            transform:ScaleY(2);*/
+            transform:Scale(2,1.5);
+/* 
+            background-color: rgb(225, 255, 0);
+            border-radius: 50%;  */
+            /* transform:rotate(-70deg); */
+
+            
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box">box</div>
+</body>
+</html>

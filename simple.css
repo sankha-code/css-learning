@@ -1,0 +1,18 @@
+#bboy{
+    color: blueviolet;
+    background-color: cadetblue;
+
+}
+.a{
+    color: deeppink;
+    background-color: blueviolet;
+
+}
+.b{
+    color:blanchedalmond;
+    background-color: tomato;
+
+}
+*{
+background-color: rgb(132, 254, 236);
+}

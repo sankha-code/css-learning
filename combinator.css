@@ -1,0 +1,14 @@
+/* div {
+    color: aqua;
+} */
+
+div>h1{
+    color: blueviolet;
+}
+div+p{
+    color: rgb(8, 225, 237);
+}
+div~p{
+    color:violet;
+
+}

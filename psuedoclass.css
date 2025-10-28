@@ -1,0 +1,41 @@
+button{
+   background-color:orange ; 
+}
+button:hover{
+    background-color: red;
+}
+#skills:checked{
+    box-shadow: 0px 0px 5px 2px rgb(2, 54,112) ;
+}/*
+ p:first-child{
+    color: brown;
+
+}
+p:last-child{
+    color: blue;
+}
+
+p:nth-child(4){
+    color:blueviolet;
+}
+p:nth-last-child(1){
+    color:aqua;
+}*/
+p:only-child{
+    color: bisque;
+}/* 
+ p:first-of-type{
+    color: aquamarine;
+ }
+ p:last-of-type{
+    color: bisque;
+ }
+ p:nth-of-type(3){
+    color:pink;
+ }
+ p:nth-last-of-type(4){
+    color:goldenrod;
+ }
+ p:only-of-type{
+    color:brown;
+ } */

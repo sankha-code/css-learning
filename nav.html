@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing:border-box;
+        }
+        nav{
+            width: 100%;
+            background-color: aqua;
+            height: 75px;
+
+            
+        }
+        nav ul{
+            height: inherit;
+            display: flex;
+            justify-content: space-evenly;
+            list-style:none;
+            align-items: center;
+            font-size:20px;
+            color:rgb(41, 202, 30);
+            cursor:pointer;
+        }
+        .active .drop-down{
+            display: none;
+    
+        }
+        .active:hover .drop-down{
+            display: block;
+            position:absolute;
+        }
+        .active:hover .drop-down ul{
+            display: block;
+            border:2px solid black;
+            width:200px;
+            height:150px;
+            background-color: bisque;
+            color:rgb(231, 21, 21);
+            font-size: 20px;
+            line-height: 40px;
+            margin-left:-100px;
+        }
+        .active:hover .drop-down ul{
+            padding:0px;
+        }
+        .active .drop-down ul li:hover{
+            background-color: black;
+            color:white;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li class="active">HOME
+            <div class="drop-down">
+                <ul>
+                    <li>mobile</li>
+                    <li>laptop</li>
+                    <li>television</li>
+                    <li>tablet</li>
+                </ul>
+            </div>
+            </li>
+
+            <li class="active">CONTACT
+                <div class="drop-down">
+                    <ul>
+                        <li>fb</li>
+                        <li>ig</li>
+                        <li>whatsapp</li>
+                        <li>linkedin</li>
+                    </ul>
+                </div>
+            </li>
+            <li class="active">ABOUT
+                <div class="drop-down">
+                    <ul>
+                        <li>hello</li>
+                        <li>gello</li>
+                        <li>slow</li>
+                        <li>listener</li>
+                    </ul>
+                </div>
+            </li>
+            <li class="active">SERVICE
+                <div class="drop-down">
+                    <ul>
+                        <li>web dev</li>
+                        <li>app dev</li>
+                        <li>data analytices</li>
+                        <li>consultance</li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </nav>
+</body>
+</html>
